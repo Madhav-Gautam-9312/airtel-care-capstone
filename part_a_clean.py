@@ -108,7 +108,7 @@ def clean_subscribers(
         lambda x: CONTRACT_MAP.get(re.sub(r"\s+", " ", _clean_str(x).lower()), _clean_str(x).lower())
     )
     df["contract"] = df["contract_clean"]
-    df.drop(columns=["contract_clean"], inplace=True)
+    df = df.drop(columns=["contract_clean"])
 
     df["tenure_num"] = df["tenure_months"].map(_to_float_or_none)
     df["charges_num"] = df["monthly_charges_inr"].map(_to_float_or_none)
