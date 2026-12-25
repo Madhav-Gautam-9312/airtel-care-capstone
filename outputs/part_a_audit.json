@@ -1,0 +1,11 @@
+{
+  "raw_rows": 2450,
+  "exact_duplicates_removed": 30,
+  "key_duplicates_removed": 20,
+  "clean_subscribers_rows": 2400,
+  "orphan_plan_rows": 12,
+  "invalid_charges_rows": 68,
+  "invalid_tenure_rows": 96,
+  "invalid_signup_date_rows": 18,
+  "billed_mismatch_rows": 70
+}
