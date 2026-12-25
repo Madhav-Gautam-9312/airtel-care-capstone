@@ -1,0 +1,9 @@
+plan_id,plan_name,line,monthly_price_inr,subscribers,churn_rate_pct,total_billed_inr
+P01,Mobile Prepaid 299,mobile,299,539,6.49,5844116.0
+P02,Mobile Prepaid 479,mobile,479,464,9.7,7461099.0
+P03,Mobile Postpaid 599,mobile,599,396,14.14,7743929.0
+P04,Mobile Postpaid 999,mobile,999,190,24.21,5974320.0
+P05,Fibre 499,broadband,499,371,8.36,6273596.0
+P06,Fibre 799,broadband,799,263,20.91,6864020.0
+P07,Fibre 1199,broadband,1199,165,38.18,6076000.0
+P08,Legacy Fibre 399,broadband,399,0,,0.0

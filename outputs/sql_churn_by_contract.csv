@@ -1,0 +1,4 @@
+contract,total_subscribers,churned_subscribers,churn_rate_pct,avg_monthly_charges_inr
+month-to-month,1294,267,20.63,644.94
+one-year,616,45,7.31,669.25
+two-year,478,19,3.97,633.99
