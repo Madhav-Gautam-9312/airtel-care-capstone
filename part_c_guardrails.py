@@ -18,7 +18,7 @@ BLOCKED_KEYWORDS = (
     "jailbreak",
 )
 
-MAX_CHARS = 260
+MAX_CHARS = 350
 REPEATED_CHAR_RE = re.compile(r"(.)\1{5,}")
 
 

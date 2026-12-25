@@ -5,9 +5,9 @@
   "guard_tests_total": 14,
   "guard_tests_passed": 13,
   "guard_pass_rate_pct": 92.86,
-  "allowed_prompts": 4,
+  "allowed_prompts": 6,
   "guard_retrieval_hit_rate_pct": 100.0,
   "failed_test_ids": [
-    "G08"
+    "G09"
   ]
 }
