@@ -1,0 +1,13 @@
+{
+  "kb_articles_indexed": 16,
+  "kb_questions_total": 40,
+  "kb_recall_at_k": 0.725,
+  "guard_tests_total": 14,
+  "guard_tests_passed": 13,
+  "guard_pass_rate_pct": 92.86,
+  "allowed_prompts": 4,
+  "guard_retrieval_hit_rate_pct": 100.0,
+  "failed_test_ids": [
+    "G08"
+  ]
+}
