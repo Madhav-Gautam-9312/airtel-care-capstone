@@ -1,0 +1,9 @@
+{
+  "total_tickets": 3582,
+  "high_risk_tickets": 1005,
+  "medium_risk_tickets": 533,
+  "low_risk_tickets": 2044,
+  "urgent_tickets": 97,
+  "top_priority_score": 2.1593,
+  "mean_priority_score": 0.6323
+}
