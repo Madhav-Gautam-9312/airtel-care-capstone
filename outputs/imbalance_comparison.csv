@@ -1,0 +1,4 @@
+strategy,accuracy,precision,recall,f1,roc_auc
+none,0.8891,0.697,0.3485,0.4646,0.8614
+class_weight_balanced,0.7845,0.365,0.7576,0.4926,0.8617
+smote,0.7887,0.3684,0.7424,0.4925,0.8578
